@@ -35,10 +35,10 @@ The project includes:
 The dashboard contains KPI cards, sales trends, category-wise analysis, size-wise analysis, and top-selling pizza insights.
 
 ### Executive Overview
-![Executive Overview](image/dashboard_overview.png)
+![Executive Overview](IMAGES/Dashboard_page1_overview.png)
 
 ### Best & Worst Sellers
-![Best & Worst Sellers](image/dashboard_best_worst_sellers.png)
+![Best & Worst Sellers](IMAGES/Dashboard_Best_And_Worst_Sellers.png)
 
 ## 📁 Repository Files
 * `pizza_sales.csv`
