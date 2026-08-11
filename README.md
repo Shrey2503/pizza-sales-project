@@ -32,11 +32,15 @@ The project includes:
 * Top & Bottom Pizzas by Orders
 
 ## 📈 Power BI Dashboard
-
 The dashboard contains KPI cards, sales trends, category-wise analysis, size-wise analysis, and top-selling pizza insights.
 
-## 📁 Repository Files
+### Executive Overview
+![Executive Overview](dashboard_overview.png)
 
+### Best & Worst Sellers
+![Best & Worst Sellers](dashboard_best_worst_sellers.png)
+
+## 📁 Repository Files
 * `pizza_sales.csv`
 * `pizza_sales_excel_file.xlsx`
 * `pizza sales.pbix`
